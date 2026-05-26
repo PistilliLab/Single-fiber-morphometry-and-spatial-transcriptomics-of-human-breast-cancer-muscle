@@ -1,0 +1,44 @@
+# =========================================================
+# Data / metadata / generated outputs
+# Ignore contents but preserve structure
+# =========================================================
+
+data/**
+metadata/**
+results/**
+
+# Preserve directories themselves
+!data/
+!metadata/
+!results/
+
+# Preserve nested directories
+!data/**/
+!metadata/**/
+!results/**/
+
+# Preserve placeholder files
+!data/**/.gitkeep
+!metadata/**/.gitkeep
+!results/**/.gitkeep
+
+# =========================================================
+# Jupyter
+# =========================================================
+
+.ipynb_checkpoints/
+
+# =========================================================
+# Python
+# =========================================================
+
+__pycache__/
+*.pyc
+
+# =========================================================
+# OS
+# =========================================================
+
+.DS_Store
+Thumbs.db
+~
