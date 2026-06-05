@@ -1,4 +1,4 @@
-name: Visium_Spatial_Analysis
+name: spatial_transcriptomics_environment
 channels:
   - conda-forge
   - bioconda

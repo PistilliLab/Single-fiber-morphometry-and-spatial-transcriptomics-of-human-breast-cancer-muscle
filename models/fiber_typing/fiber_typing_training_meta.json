@@ -1,0 +1,33 @@
+{
+  "feature_columns": [
+    "C1_mean",
+    "C1_median",
+    "C1_p10",
+    "C1_p90",
+    "C1_std",
+    "C1_mad",
+    "C1_rim_core_contrast",
+    "C2_mean",
+    "C2_median",
+    "C2_p10",
+    "C2_p90",
+    "C2_std",
+    "C2_mad",
+    "C2_rim_core_contrast",
+    "C3_mean",
+    "C3_median",
+    "C3_p10",
+    "C3_p90",
+    "C3_std",
+    "C3_mad",
+    "C3_rim_core_contrast",
+    "C1_over_C2",
+    "C1_over_C3",
+    "C2_over_C3"
+  ],
+  "classes": [
+    "Type I (Red)",
+    "Type IIA (Green)",
+    "Type IIX (Blue)"
+  ]
+}

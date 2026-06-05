@@ -20,6 +20,7 @@ results/**
 # Preserve placeholder files
 !data/**/.gitkeep
 !metadata/**/.gitkeep
+
 !results/**/.gitkeep
 
 # =========================================================
