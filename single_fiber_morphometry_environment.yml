@@ -12,11 +12,13 @@ dependencies:
   - matplotlib-scalebar=0.9
   - numpy=1.26
   - pandas=2.3
+  - patsy=1.0
   - pillow=11.3
   - python=3.12
   - scikit-image=0.25
   - scikit-learn=1.7
   - scipy=1.16
   - seaborn=0.13
+  - statsmodels=0.14
   - tifffile=2024.12
   - zarr=2.13
